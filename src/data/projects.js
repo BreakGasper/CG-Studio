@@ -530,7 +530,7 @@ export const projects = [
     "cat": "android",
     "platform": "Android",
     "year": 2022,
-    "visibility": "private",
+    "visibility": "public",
     "repo": null,
     "desc": "App de pedidos de pizza: arma tu pizza con ingredientes extra, paquetes, promociones y agenda de pedidos.",
     "tags": [
