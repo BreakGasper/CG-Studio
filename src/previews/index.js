@@ -7,6 +7,10 @@ export const previews = {
     host: 'mrapp-b8d1e.web.app',
     views: [{ id: 'app', label: 'App', url: 'https://mrapp-b8d1e.web.app/', mode: 'phone' }],
   },
+  'anonimus-pizza': {
+    host: 'anonimus-pizza.web.app',
+    views: [{ id: 'app', label: 'App', url: 'https://anonimus-pizza.web.app/', mode: 'phone' }],
+  },
   invitacion: {
     host: 'miinvitacion.demo',
     views: [
