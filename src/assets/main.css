@@ -768,3 +768,35 @@ section h2{font-weight:600;letter-spacing:-.04em}
   .faq summary{padding-block:14px}
   section[id]{scroll-margin-top:64px}
 }
+
+/* ===== Proyectos: tarjetas con vida ===== */
+.proj{position:relative;transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transform-style:preserve-3d;will-change:transform;transition:transform .35s var(--ease-out,ease),box-shadow .35s var(--ease-out,ease),border-color .3s}
+:root[data-theme="light"] .proj{border-color:transparent;box-shadow:var(--shadow,none)}
+.car-item .proj:hover{transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.proj::before{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;border-radius:inherit;opacity:0;transition:opacity .35s;background:radial-gradient(420px circle at var(--gx,50%) var(--gy,0%),rgba(255,255,255,.28),transparent 55%)}
+.shot::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(6,12,20,.55));opacity:0;transition:opacity .35s;pointer-events:none}
+.proj .shot .tag,.proj .shot .num{z-index:2}
+.proj .meta h3{transition:color .25s}
+.proj .chips span{transition:transform .3s var(--ease-out,ease),border-color .25s,color .25s}
+.car-item.on .proj{box-shadow:var(--shadow,0 20px 50px -22px rgba(0,0,0,.5)),0 0 0 1.5px color-mix(in srgb,var(--acc) 55%,transparent)}
+@media (hover:hover){
+  .proj:hover{box-shadow:0 30px 60px -24px rgba(20,32,43,.35),0 0 0 1.5px color-mix(in srgb,var(--acc) 60%,transparent)}
+  .proj:hover::before{opacity:1}
+  .proj:hover .shot::after{opacity:1}
+  .proj:hover .meta h3{color:var(--t2,var(--acc))}
+  .proj:hover .chips span{border-color:color-mix(in srgb,var(--acc) 55%,var(--line));color:var(--ink)}
+  .proj:hover .chips span:nth-child(2){transition-delay:.04s}.proj:hover .chips span:nth-child(3){transition-delay:.08s}
+  .shot .pbtn{opacity:0;transform:translate(-50%,-38%) scale(.88);transition:opacity .3s var(--ease-out,ease),transform .35s var(--ease-out,ease),box-shadow .25s}
+  .proj:hover .shot .pbtn,.shot .pbtn:focus-visible{opacity:1;transform:translate(-50%,-50%) scale(1)}
+  .proj:hover .shot .mock{transform:scale(1.06) translateY(-2px)}
+}
+/* entrada escalonada al abrir la sección o cambiar el filtro */
+@keyframes projIn{from{opacity:0;translate:0 26px;scale:.96}}
+.car-item,.grid>.proj{animation:projIn .6s var(--ease-out,cubic-bezier(.22,1,.36,1)) calc(var(--i,0)*55ms) backwards}
+/* barra de progreso del carrusel automático */
+.car-prog{display:block;width:70px;height:4px;border-radius:4px;background:var(--line);overflow:hidden;margin-left:6px}
+.car-prog i{display:block;height:100%;width:100%;background:var(--acc);transform-origin:left;transform:scaleX(0);animation:cprog 3.8s linear forwards;animation-play-state:paused}
+.car-prog i.run{animation-play-state:running}
+@keyframes cprog{to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.car-item,.grid>.proj{animation:none}.proj{transform:none!important}.car-prog{display:none}}
+@media (hover:none){.proj{transform:none!important}}

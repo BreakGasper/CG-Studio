@@ -113,7 +113,7 @@ onBeforeUnmount(() => { clearInterval(timer); cancelAnimationFrame(raf); window.
     <div v-if="view === 'carousel'" class="car" @mouseenter="hover = true" @mouseleave="hover = false" @focusin="hover = true" @focusout="hover = false">
       <div ref="track" class="car-track" tabindex="0" role="region" aria-label="Carrusel de proyectos"
         @scroll.passive="onScroll" @dragstart.prevent @pointerdown="down" @pointermove="move" @pointerup="up" @pointerleave="up" @click.capture="blockClick">
-        <div v-for="(p, i) in visible" :key="p.id" class="car-item" :class="{ on: i === active }">
+        <div v-for="(p, i) in visible" :key="p.id" class="car-item" :class="{ on: i === active }" :style="{ '--i': i }">
           <ProjectCard :project="p" @preview="open = $event" />
         </div>
       </div>
@@ -121,6 +121,7 @@ onBeforeUnmount(() => { clearInterval(timer); cancelAnimationFrame(raf); window.
         <button type="button" class="car-btn" aria-label="Anterior" @click="prev"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" /></svg></button>
         <span class="car-count"><b>{{ Math.min(active + 1, visible.length) }}</b> / {{ visible.length }}</span>
         <button type="button" class="car-btn" aria-label="Siguiente" @click="next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg></button>
+        <span class="car-prog" aria-hidden="true"><i :key="active + filter" :class="{ run }"></i></span>
         <button type="button" class="car-btn car-play" :aria-label="playing ? 'Pausar' : 'Reproducir'" @click="playing = !playing">
           <svg v-if="playing" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" /></svg>
           <svg v-else viewBox="0 0 24 24"><path d="M7 5l12 7-12 7z" /></svg>
@@ -129,7 +130,7 @@ onBeforeUnmount(() => { clearInterval(timer); cancelAnimationFrame(raf); window.
     </div>
 
     <div v-else class="grid">
-      <ProjectCard v-for="p in visible" :key="p.id" :project="p" @preview="open = $event" />
+      <ProjectCard v-for="(p, i) in visible" :key="p.id" :project="p" :style="{ '--i': i }" @preview="open = $event" />
     </div>
     <PreviewModal v-if="open" :project="open" @close="open = null" />
   </section>

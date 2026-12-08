@@ -4,11 +4,27 @@ import { SHOW_REPO_LINKS } from '../data/projects'
 import { hasPreview } from '../previews'
 
 defineProps({ project: { type: Object, required: true } })
+
+// Inclinación 3D y brillo que siguen al puntero (solo ratón, sin "reducir movimiento")
+const reduce = typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches
+function tilt(e) {
+  if (reduce || e.pointerType !== 'mouse') return
+  const el = e.currentTarget, r = el.getBoundingClientRect()
+  const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height
+  el.style.setProperty('--ry', ((x - .5) * 9).toFixed(2) + 'deg')
+  el.style.setProperty('--rx', ((.5 - y) * 7).toFixed(2) + 'deg')
+  el.style.setProperty('--gx', (x * 100).toFixed(1) + '%')
+  el.style.setProperty('--gy', (y * 100).toFixed(1) + '%')
+}
+function untilt(e) {
+  const el = e.currentTarget
+  ;['--rx', '--ry'].forEach((k) => el.style.removeProperty(k))
+}
 defineEmits(['preview'])
 </script>
 
 <template>
-  <article class="proj">
+  <article class="proj" @pointermove="tilt" @pointerleave="untilt">
     <div class="shot">
       <ProjectMockup :project="project" />
       <span class="tag">{{ project.platform }}</span>
