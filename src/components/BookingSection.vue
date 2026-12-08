@@ -152,7 +152,7 @@ async function requestQuote() {
 <template>
   <section id="book">
     <div class="eyebrow">Agenda y cotización</div>
-    <h2 class="disp">Agenda una cita o cotiza en minutos</h2>
+    <h2 class="disp">Agenda una cita<span class="t2"> o cotiza en minutos</span></h2>
 
     <div class="bk">
       <div class="bk-main">

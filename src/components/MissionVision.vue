@@ -11,7 +11,7 @@ const icons = {
 <template>
   <section id="mission">
     <div class="eyebrow">Propósito</div>
-    <h2 class="disp">Misión y visión</h2>
+    <h2 class="disp">Misión<span class="t2"> y visión</span></h2>
     <div class="mv">
       <article v-for="m in missionVision" :key="m.id" class="mv-card">
         <span class="mv-ico" aria-hidden="true">
