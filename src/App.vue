@@ -72,7 +72,12 @@ onBeforeUnmount(() => document.removeEventListener('click', onLink))
     <TopBar />
     <div data-pane="inicio"><HeroSection /></div>
     <div data-pane="inicio"><ClientsStrip /></div>
-    <div data-pane="empresa"><AboutSection /></div>
+    <div data-pane="empresa">
+      <nav class="subnav" aria-label="Ir a una sección">
+        <a href="#about">Nosotros</a><a href="#services">Servicios</a><a href="#experience">Experiencia</a><a href="#tech">Tecnología</a><a href="#method">Método</a><a href="#faq">Preguntas</a>
+      </nav>
+      <AboutSection />
+    </div>
     <div data-pane="empresa"><MissionVision /></div>
     <div data-pane="inicio"><WorkSection /></div>
     <div data-pane="empresa"><ServicesSection /></div>
