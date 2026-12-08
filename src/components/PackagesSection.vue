@@ -7,7 +7,7 @@ const money = (n) => new Intl.NumberFormat('es-MX', { style: 'currency', currenc
 <template>
   <section id="packages">
     <div class="eyebrow">Paquetes</div>
-    <h2 class="disp">Elige cómo empezar</h2>
+    <h2 class="disp">Elige<span class="t2"> cómo empezar</span></h2>
     <p class="lead">Tres puntos de partida claros. Todo se ajusta a tu proyecto; el precio final se confirma tras revisar el alcance.</p>
     <div class="pk-grid">
       <article v-for="p in packages" :key="p.id" class="pk" :class="{ feat: p.featured }">

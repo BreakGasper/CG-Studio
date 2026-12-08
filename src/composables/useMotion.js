@@ -29,7 +29,7 @@ function progressBar() {
 }
 
 function heroEntrance() {
-  const targets = ['.hero h1', '.hero .sub','.hero .hcta','.hero .ribbon', '.hero .hstats > div', '.top-meta, .topbar']
+  const targets = ['.hero .hav', '.hero h1', '.hero .sub','.hero .hcta','.hero .frame', '.hero .hstats > div', '.top-meta, .topbar']
     .flatMap((s) => [...document.querySelectorAll(s)])
   if (!targets.length) return
   gsap.from(targets, { opacity: 0, y: 26, duration: 0.9, ease: 'power3.out', stagger: 0.09, clearProps: 'transform,opacity' })

@@ -5,7 +5,7 @@ import { services } from '../data/content'
 <template>
   <section id="services">
     <div class="eyebrow">Servicios</div>
-    <h2 class="disp">Lo que hacemos</h2>
+    <h2 class="disp">Lo que<span class="t2"> hacemos</span></h2>
     <div class="svc" style="margin-top:28px">
       <div v-for="s in services" :key="s.n">
         <div class="ico">{{ s.n }}</div>

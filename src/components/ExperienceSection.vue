@@ -5,7 +5,7 @@ import { experience } from '../data/content'
 <template>
   <section id="experience">
     <div class="eyebrow">Experiencia por sector</div>
-    <h2 class="disp">Áreas en las que hemos desarrollado</h2>
+    <h2 class="disp">Áreas en las que<span class="t2"> hemos desarrollado</span></h2>
     <p class="lead">Conocemos cómo funciona cada negocio, no solo cómo se programa. Esto es lo que hemos construido.</p>
     <div class="xp-grid">
       <article v-for="x in experience" :key="x.id" class="xp">

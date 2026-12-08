@@ -27,7 +27,7 @@ export function loadTheme() {
     return
   }
   const prefersLight = window.matchMedia?.('(prefers-color-scheme: light)').matches
-  theme.value = prefersLight ? 'light' : 'dark'
+  theme.value = 'light'
   document.documentElement.dataset.theme = theme.value
 }
 

@@ -73,7 +73,7 @@ function reset() {
     <div class="cf">
       <div class="cf-info">
         <div class="eyebrow">Contacto</div>
-        <h2 class="disp">Cuéntanos tu idea</h2>
+        <h2 class="disp">Cuéntanos<span class="t2"> tu idea</span></h2>
         <p class="lead">Escríbenos y te respondemos con una propuesta. Cuanto más detalle nos des, mejor.</p>
         <ul class="cf-list">
           <li><b>Correo</b><a :href="`mailto:${contactEmail}`">{{ contactEmail }}</a></li>

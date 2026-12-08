@@ -2,36 +2,39 @@
 import { stats } from '../data/content'
 import CountUp from './CountUp.vue'
 import { openBooking } from '../composables/useUi'
+
+// Cada servicio es un "vial" con su propia tapa de color (misma etiqueta, distinto color)
+const vials = [
+  { k: 'api', n: 'API', d: 'Integraciones', c: '#7c5cf0' },
+  { k: 'app', n: 'App', d: 'Móvil y escritorio', c: '#2b7bf0' },
+  { k: 'web', n: 'Web', d: 'Sitios y tiendas', c: '#14c8d8', big: true },
+  { k: 'ia', n: 'IA', d: 'Agentes y bots', c: '#f08a2b' },
+  { k: 'plat', n: 'SaaS', d: 'Plataformas a medida', c: '#ee4b5a' },
+]
 </script>
 
 <template>
   <div class="hero">
-    <h1 class="disp">Construimos <span class="hl">software</span> <span class="hl o">&amp; plataformas</span> que la gente recuerda</h1>
+    <span class="pill hav"><i class="dot"></i>Disponible para proyectos</span>
+    <h1 class="disp">Construimos <span class="t2">software &amp; plataformas</span> que la gente recuerda</h1>
     <p class="sub">Web, apps, plataformas y agentes de IA a la medida. Diseño e ingeniería de un solo equipo, con precios en pesos y entregas claras.</p>
     <div class="hcta">
       <a class="btn pri" href="#book" @click.prevent="openBooking('cotiza')">Cotizar mi proyecto</a>
       <a class="btn" href="#book" @click.prevent="openBooking('cita')">Agendar una llamada</a>
       <span class="hnote"><i></i>Respondemos en menos de 24 h</span>
     </div>
-    <div class="ribbon">
-      <svg viewBox="0 0 760 360" aria-hidden="true">
-        <defs>
-          <linearGradient id="g1" x1="0" x2="1">
-            <stop offset="0" stop-color="var(--acc)" stop-opacity="0" />
-            <stop offset=".35" stop-color="var(--acc)" stop-opacity=".8" />
-            <stop offset="1" stop-color="var(--acc)" />
-          </linearGradient>
-          <path id="circ" d="M392,150 m-62,0 a62,62 0 1,1 124,0 a62,62 0 1,1 -124,0" />
-        </defs>
-        <path d="M20,240 C140,260 230,190 330,150 L392,150 C470,150 520,120 560,150 C640,200 620,330 500,330 C400,330 360,250 420,200 C470,160 560,170 640,150 C700,135 740,120 760,110" fill="none" stroke="url(#g1)" stroke-width="64" stroke-linecap="round" stroke-linejoin="round" />
-        <circle cx="392" cy="150" r="82" fill="#0a0c0a" stroke="#1d241d" />
-        <g class="badge-rot"><text fill="#fff" font-size="13" font-weight="600" letter-spacing="3.4" font-family="Inter"><textPath href="#circ">DESDE 2018 · AGENCIA · PREMIADA · SOFTWARE ·</textPath></text></g>
-        <g fill="none" stroke="#fff" stroke-width="1.3" opacity=".85">
-          <ellipse cx="392" cy="150" rx="14" ry="34" />
-          <ellipse cx="392" cy="150" rx="24" ry="34" transform="rotate(20 392 150)" />
-          <ellipse cx="392" cy="150" rx="24" ry="34" transform="rotate(-20 392 150)" />
-        </g>
-      </svg>
+    <div class="frame" aria-hidden="true">
+      <div class="fbar"><i></i><i></i><i></i><span>cgstudio.web.app</span></div>
+      <div class="fscreen">
+        <div class="fnav"><b>Web</b><b>App</b><b>IA</b><b>API</b></div>
+        <svg class="flogo" viewBox="0 0 1114 530"><use href="#cg" /></svg>
+        <div class="vials">
+          <div v-for="v in vials" :key="v.k" class="vial" :class="{ big: v.big }" :style="{ '--vc': v.c }">
+            <span class="cap"></span>
+            <div class="glass"><div class="lab"><small>CG</small><b>{{ v.n }}</b><em>{{ v.d }}</em></div></div>
+          </div>
+        </div>
+      </div>
     </div>
     <div class="hstats">
       <div v-for="s in stats" :key="s.label">

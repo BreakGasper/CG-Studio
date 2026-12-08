@@ -91,7 +91,7 @@ onBeforeUnmount(() => { clearInterval(timer); cancelAnimationFrame(raf); window.
 <template>
   <section id="work">
     <div class="eyebrow">Proyectos</div>
-    <h2 class="disp">Lo que hemos construido</h2>
+    <h2 class="disp">Lo que hemos<span class="t2"> construido</span></h2>
     <p class="lead">{{ projects.length }} proyectos de apps móviles, web, plugins y servicios. Cada uno con su mockup.</p>
 
     <div class="wk-bar">

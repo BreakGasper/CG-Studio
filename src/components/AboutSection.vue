@@ -5,7 +5,7 @@ import { timeline, awards } from '../data/content'
 <template>
   <section id="about">
     <div class="eyebrow">Nosotros</div>
-    <h2 class="disp">Software con claridad, estrategia y velocidad</h2>
+    <h2 class="disp">Software con claridad,<span class="t2"> estrategia y velocidad</span></h2>
     <p class="lead">Combinamos ingeniería, producto e IA para que cada proyecto sea funcional, escalable y fácil de mantener.</p>
     <div class="about-grid">
       <div class="tl">

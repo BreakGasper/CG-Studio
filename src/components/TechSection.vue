@@ -8,7 +8,7 @@ const mobile = useIsMobile()
 <template>
   <section id="tech">
     <div class="eyebrow">Tecnologías</div>
-    <h2 class="disp">Herramientas que dominamos</h2>
+    <h2 class="disp">Herramientas<span class="t2"> que dominamos</span></h2>
     <p class="lead">Del móvil nativo a la web, SAP, bases de datos y la nube.</p>
     <div class="tgrid">
       <!-- En móvil cada grupo se abre de uno en uno (acordeón); en escritorio se ven todos abiertos. -->
