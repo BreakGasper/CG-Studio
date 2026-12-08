@@ -653,3 +653,23 @@ html.lenis,html.lenis body{height:auto}
 .scroll-progress{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--acc),var(--hl,var(--acc)));z-index:60;pointer-events:none}
 @media (min-width:1101px){.ck{left:39vw}}
 html.fonts-wait .hero{visibility:hidden}
+
+/* Inicio rediseñado */
+.hero .sub{color:var(--mute);font-size:clamp(16px,1.3vw,19px);line-height:1.55;max-width:34em;margin-top:22px}
+.hcta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px;margin-top:26px}
+.hcta .btn{padding:14px 26px;font-size:15px}
+.hnote{display:inline-flex;align-items:center;gap:8px;color:var(--mute);font-size:13px;margin-left:6px}
+.hnote i{width:8px;height:8px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 0 var(--acc);animation:ping 2.2s ease-out infinite}
+@keyframes ping{70%{box-shadow:0 0 0 9px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.hero .ribbon{margin-top:6px;height:320px;filter:drop-shadow(0 30px 60px color-mix(in srgb,var(--acc) 22%,transparent))}
+.hstats{gap:14px;margin-top:10px}
+.hstats>div{flex:1 1 150px;border:1px solid var(--line);border-radius:20px;padding:18px 20px;background:color-mix(in srgb,var(--card) 70%,transparent);transition:border-color .25s var(--ease-out,ease),transform .25s var(--ease-out,ease)}
+@media (hover:hover){.hstats>div:hover{border-color:var(--acc);transform:translateY(-3px)}}
+.hstats b{font-size:clamp(36px,3.6vw,56px)}
+.hstats span{display:block;margin-top:6px}
+@media (max-width:1100px){.hcta .btn{flex:1 1 auto;justify-content:center}.hero .ribbon{height:240px}}
+@media (prefers-reduced-motion:reduce){.hnote i{animation:none}}
+.hcta .btn.pri{background:var(--acc);color:var(--acc-ink);border-color:var(--acc)}
+.hcta .btn:not(.pri){background:transparent;color:var(--ink);border-color:var(--line)}
+.hcta .btn.pri:hover:not(:disabled),.hcta .btn.pri:focus-visible{background:var(--hl);color:#fff;border-color:var(--hl)}
+.hcta .btn:not(.pri):hover:not(:disabled),.hcta .btn:not(.pri):focus-visible{background:var(--ink);color:var(--bg);border-color:var(--ink)}
