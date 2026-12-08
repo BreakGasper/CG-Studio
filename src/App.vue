@@ -5,6 +5,7 @@ import { applySiteConfig, applyCachedSiteConfig, SITE_KEY } from './data/siteCon
 import { loadSiteConfig } from './firebase/store'
 import { countVisit, startAnalytics } from './firebase/track'
 import { setupReveal } from './composables/useReveal'
+import { setupMotion } from './composables/useMotion'
 import CookieNotice from './components/CookieNotice.vue'
 import MobileTabs from './components/MobileTabs.vue'
 import SvgSprite from './components/SvgSprite.vue'
@@ -52,6 +53,7 @@ onMounted(() => {
   })
   loadTheme()
   setupReveal()
+  setupMotion()
   document.addEventListener('click', onLink)
   if (location.hash.length > 1 && isMobileMode()) goToSection(location.hash.slice(1))
 })

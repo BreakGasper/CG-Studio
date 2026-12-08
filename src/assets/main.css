@@ -645,3 +645,11 @@ a,button,summary,[role=button],input,select,textarea,label{touch-action:manipula
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   .js-rv [data-rv]{opacity:1;translate:none}
 }
+
+/* ===== Movimiento: Lenis, progreso de scroll, cookies en escritorio ===== */
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-stopped{overflow:hidden}
+.scroll-progress{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--acc),var(--hl,var(--acc)));z-index:60;pointer-events:none}
+@media (min-width:1101px){.ck{left:39vw}}
+html.fonts-wait .hero{visibility:hidden}
