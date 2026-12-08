@@ -1,3 +1,4 @@
+import { smoothTo } from './useMotion'
 import { ref } from 'vue'
 
 // Estado compartido de la interfaz: menú, selector de color y tema.
@@ -64,7 +65,8 @@ export function goToSection(id) {
   if (t && t !== tab.value) setTab(t, { top: false })
   requestAnimationFrame(() => {
     if (mobile && (id === 'home' || id === 'inicio')) { window.scrollTo({ top: 0, behavior: 'smooth' }); return }
-    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    const target = document.getElementById(id)
+    if (target) smoothTo(target)
   })
 }
 
