@@ -1,11 +1,18 @@
 <script setup>
 import { stats } from '../data/content'
 import CountUp from './CountUp.vue'
+import { openBooking } from '../composables/useUi'
 </script>
 
 <template>
   <div class="hero">
     <h1 class="disp">Construimos <span class="hl">software</span> <span class="hl o">&amp; plataformas</span> que la gente recuerda</h1>
+    <p class="sub">Web, apps, plataformas y agentes de IA a la medida. Diseño e ingeniería de un solo equipo, con precios en pesos y entregas claras.</p>
+    <div class="hcta">
+      <a class="btn pri" href="#book" @click.prevent="openBooking('cotiza')">Cotizar mi proyecto</a>
+      <a class="btn" href="#book" @click.prevent="openBooking('cita')">Agendar una llamada</a>
+      <span class="hnote"><i></i>Respondemos en menos de 24 h</span>
+    </div>
     <div class="ribbon">
       <svg viewBox="0 0 760 360" aria-hidden="true">
         <defs>
