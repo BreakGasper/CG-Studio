@@ -733,3 +733,38 @@ section h2{font-weight:600;letter-spacing:-.04em}
 :root[data-theme="light"] .cta-big .btn{background:var(--acc);color:#04222a;border-color:var(--acc)}
 @media (prefers-reduced-motion:reduce){.vial{animation:none}}
 @media(max-width:1100px){.top{padding-right:56px}}
+
+/* ===== Móvil más claro y rápido de usar ===== */
+.subnav{display:none}
+@media(max-width:1100px){
+  main{padding:12px 16px 40px}
+  .top{margin-bottom:20px;gap:10px}
+  .top small{display:none}
+  .top .av{width:64px!important;height:30px!important}
+  .hero .hav{margin-bottom:14px}
+  .hero h1{font-size:clamp(34px,10.4vw,48px)}
+  .hero .sub{font-size:15.5px;margin-top:14px}
+  .hcta{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+  .hcta .btn{padding:14px 10px;font-size:14px;justify-content:center;text-align:center}
+  .hnote{grid-column:1/-1;justify-content:center;margin:2px 0 0}
+  .frame{margin-top:28px;border-radius:22px}
+  .fnav{display:none}
+  .fscreen{min-height:300px;padding-top:14px}
+  .flogo{width:52%;margin:6px 0 14px}
+  .hero .hstats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .hero .hstats>div{flex:none;padding:12px 10px;border-radius:16px;text-align:center}
+  .hero .hstats b{font-size:26px}
+  .hero .hstats span{font-size:11.5px;line-height:1.25}
+  section{padding-top:64px}
+  section h2{font-size:clamp(28px,8.6vw,38px)}
+  .lead{font-size:15px;margin-bottom:22px}
+  /* barra de accesos rápidos dentro de Empresa */
+  .subnav{display:flex;gap:8px;overflow-x:auto;position:sticky;top:0;z-index:7;margin:0 -16px;padding:10px 16px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);scrollbar-width:none}
+  .subnav::-webkit-scrollbar{display:none}
+  .subnav a{flex:none;padding:9px 16px;border-radius:999px;background:var(--card);box-shadow:var(--shadow,none);font:600 13px Geist,Inter,sans-serif;white-space:nowrap}
+  .subnav a:active{background:var(--acc);color:var(--acc-ink)}
+  /* áreas táctiles mínimas de 44px */
+  .btn,.mtabs button,.tgroup summary,.faq summary{min-height:44px}
+  .faq summary{padding-block:14px}
+  section[id]{scroll-margin-top:64px}
+}
