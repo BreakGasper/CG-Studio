@@ -11,6 +11,10 @@ export const previews = {
     host: 'anonimus-pizza.web.app',
     views: [{ id: 'app', label: 'App', url: 'https://anonimus-pizza.web.app/', mode: 'phone' }],
   },
+  'prueba-de-vida': {
+    host: 'prueba-de-vida-ruby.vercel.app',
+    views: [{ id: 'app', label: 'App', url: 'https://prueba-de-vida-ruby.vercel.app/', mode: 'phone' }],
+  },
   invitacion: {
     host: 'miinvitacion.demo',
     views: [

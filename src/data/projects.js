@@ -15,6 +15,29 @@ export const projectFilters = [
 
 export const projects = [
   {
+    "id": "prueba-de-vida",
+    "name": "Prueba de vida",
+    "cat": "web",
+    "platform": "Web",
+    "year": 2026,
+    "visibility": "private",
+    "repo": "",
+    "desc": "Prototipo de verificación de identidad con INE: captura de la credencial, lectura de datos, prueba de vida y comparación facial, todo en el navegador.",
+    "tags": [
+      "Next.js",
+      "OCR",
+      "Visión por computadora"
+    ],
+    "mock": {
+      "device": "phone",
+      "layout": "fingerprint",
+      "c1": "#14c8d8",
+      "c2": "#0c4a6e",
+      "title": "Verifica tu identidad",
+      "cta": "Iniciar prueba de vida"
+    }
+  },
+  {
     "id": "dailyexpress",
     "name": "Daily Express",
     "cat": "web",
