@@ -1,5 +1,6 @@
 <script setup>
 import { cv, contactEmail } from '../data/content'
+const base = import.meta.env.BASE_URL
 </script>
 
 <template>
@@ -8,6 +9,7 @@ import { cv, contactEmail } from '../data/content'
     <h2 class="disp">Carlos Mendiola, <span class="t2">detrás de CG Studio</span></h2>
     <p class="lead">{{ cv.profile }}</p>
     <div class="cv-meta"><span>{{ cv.role }}</span><span>{{ cv.location }}</span><a :href="`mailto:${contactEmail}`">{{ contactEmail }}</a></div>
+    <a class="btn cv-dl" :href="`${base}CV_Carlos_Mendiola.pdf`" download="CV_Carlos_Mendiola.pdf">Descargar CV (PDF)</a>
 
     <div class="cv-grid">
       <div class="cv-main">
