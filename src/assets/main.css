@@ -818,3 +818,4 @@ section h2{font-weight:600;letter-spacing:-.04em}
 .cv-side{display:grid;gap:12px;position:sticky;top:20px}
 @media(max-width:1100px){.cv-grid{grid-template-columns:1fr}.cv-side{position:static}}
 @media(max-width:600px){.cv-skills{grid-template-columns:1fr}}
+.cv-dl{display:inline-flex;margin-top:16px;background:var(--t2)!important;color:#fff!important;border-radius:999px;padding:12px 22px;min-height:44px;align-items:center;font-weight:600;text-decoration:none}
