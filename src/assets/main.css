@@ -800,3 +800,21 @@ section h2{font-weight:600;letter-spacing:-.04em}
 @keyframes cprog{to{transform:scaleX(1)}}
 @media (prefers-reduced-motion:reduce){.car-item,.grid>.proj{animation:none}.proj{transform:none!important}.car-prog{display:none}}
 @media (hover:none){.proj{transform:none!important}}
+
+/* CV */
+.cv-meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font-size:14px;color:var(--mute)}
+.cv-meta span:first-child{color:var(--t2);font-weight:600}
+.cv-meta a{color:inherit;text-decoration:underline}
+.cv-grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:20px;margin-top:24px;align-items:start}
+.cv-h{font-size:18px;margin:24px 0 10px}.cv-h:first-child{margin-top:0}
+.cv-job{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:12px;box-shadow:var(--shadow)}
+.cv-job header{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.cv-job time{font-size:13px;color:var(--t2);font-weight:600}
+.cv-job small{display:block;color:var(--mute);margin:2px 0 8px}
+.cv-job ul,.cv-box ul{margin:0;padding-left:18px;font-size:14px;line-height:1.55;color:var(--mute)}
+.cv-skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cv-sk,.cv-box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;box-shadow:var(--shadow)}
+.cv-sk h4,.cv-box h4{margin:0 0 8px;font-size:14px}
+.cv-side{display:grid;gap:12px;position:sticky;top:20px}
+@media(max-width:1100px){.cv-grid{grid-template-columns:1fr}.cv-side{position:static}}
+@media(max-width:600px){.cv-skills{grid-template-columns:1fr}}

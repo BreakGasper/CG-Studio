@@ -6,11 +6,12 @@ import { projects } from './projects'
 export const navItems = [
   { id: 'home', label: 'Inicio', n: '01' },
   { id: 'about', label: 'Nosotros', n: '02' },
-  { id: 'work', label: 'Proyectos', n: '03' },
-  { id: 'services', label: 'Servicios', n: '04' },
-  { id: 'method', label: 'Método', n: '05' },
-  { id: 'book', label: 'Agenda y cotiza', n: '06' },
-  { id: 'contact', label: 'Contacto', n: '07' },
+  { id: 'cv', label: 'Mi CV', n: '03' },
+  { id: 'work', label: 'Proyectos', n: '04' },
+  { id: 'services', label: 'Servicios', n: '05' },
+  { id: 'method', label: 'Método', n: '06' },
+  { id: 'book', label: 'Agenda y cotiza', n: '07' },
+  { id: 'contact', label: 'Contacto', n: '08' },
 ]
 
 export const dockItems = [
@@ -268,3 +269,27 @@ export const sideFacts = [
   { n: '6+', l: 'años de experiencia' },
   { n: 'IA', l: 'Android · Flutter · Vue · SAP' },
 ]
+
+// CV de Carlos Mendiola Gaspar (tomado de su CV en PDF). Sin teléfono ni referencias, por privacidad.
+export const cv = {
+  name: 'Carlos Alberto Mendiola Gaspar',
+  role: 'Android Developer · Flutter Developer · SAP ABAP Developer · Full Stack Developer',
+  location: 'Guadalajara, Jalisco, México',
+  profile: 'Ingeniero en Sistemas Computacionales con más de 6 años de experiencia en el desarrollo de aplicaciones móviles, desarrollo web y soluciones empresariales con SAP ABAP. Me especializo en crear soluciones eficientes, escalables y de alta calidad, integrando tecnologías modernas y buenas prácticas de desarrollo para optimizar procesos y generar valor en las organizaciones.',
+  jobs: [
+    { role: 'Desarrollador Android Senior', org: 'Mavi Occidente', period: '05/2022 – Actualidad', points: ['Desarrollo y mantenimiento de aplicaciones Android nativas con Kotlin y Java.', 'Integración con servicios REST, Firebase, SQLite y APIs externas.', 'Implementación de MVVM, Clean Architecture y patrones de diseño.', 'Publicación y mantenimiento de aplicaciones en Google Play.'] },
+    { role: 'Desarrollador Android', org: 'Supollo (Prácticas Profesionales)', period: '10/2020 – 02/2022', points: ['Sistema de gestión de calidad en Android con Firebase.', 'Sistema de inventarios con SQLite.', 'Pruebas, depuración y documentación de aplicaciones.', 'Capacitado y certificado como Inspector de Calidad.'] },
+    { role: 'Desarrollador Android Freelance', org: 'Fortin, Sauceda', period: '11/2018 – 09/2019', points: ['Punto de venta en Android con SQLite.', 'Módulos de ventas, productos y reportes.', 'Soporte y mantenimiento de la aplicación.'] },
+  ],
+  education: { school: 'Instituto Tecnológico Mario Molina Pasquel y Henríquez – Campus Cocula', degree: 'Ingeniería en Sistemas Computacionales', period: '2017 – 2022' },
+  skills: [
+    { title: 'Desarrollo móvil', items: ['Android Studio (Java, Kotlin)', 'Flutter (Dart)', 'Firebase (Auth, Firestore, Storage, FCM, Crashlytics)', 'SQLite / Room', 'MVVM, MVC, Clean Architecture', 'Retrofit, Dio, APIs REST', 'Coroutines, Hilt / Dagger, WorkManager', 'Google Maps SDK'] },
+    { title: 'Desarrollo web', items: ['HTML5, CSS3, JavaScript, TypeScript', 'Vue 3, Composition API, Pinia, Vue Router, Vite', 'Vuetify, PrimeVue, Axios, Bootstrap', 'PHP (avanzado)', 'MySQL / SQL Server', 'APIs REST y AWS', 'Autenticación JWT'] },
+    { title: 'SAP ABAP', items: ['ABAP OO', 'OData Services y SAP Gateway', 'SmartForms y CDS Views', 'Integración SAP Fiori', 'ALV Grid y Reportes', 'Functions, Forms y BAPI'] },
+    { title: 'SQL Server y AWS', items: ['SSMS, Stored Procedures, Views, Functions', 'Optimización de consultas', 'Diseño de bases de datos relacionales', 'AWS S3, Lambda y API Gateway'] },
+  ],
+  tools: ['Postman', 'Visual Studio Code', 'Git', 'GitLab', 'Apache', 'Microsoft Office', 'Photoshop'],
+  soft: ['Trabajo en equipo', 'Comunicación efectiva', 'Liderazgo', 'Gestión de personal', 'Autodidacta', 'Orientado a resultados', 'Trabajo bajo presión'],
+  langs: ['Español: nativo', 'Inglés: básico (hablado, lectura y escritura)'],
+  extra: ['Disponibilidad para viajar', 'Disponibilidad de horario', 'Puedo trabajar en home office'],
+}

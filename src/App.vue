@@ -21,6 +21,7 @@ import MissionVision from './components/MissionVision.vue'
 import WorkSection from './components/WorkSection.vue'
 import ServicesSection from './components/ServicesSection.vue'
 import ExperienceSection from './components/ExperienceSection.vue'
+import CvSection from './components/CvSection.vue'
 import PackagesSection from './components/PackagesSection.vue'
 import TechSection from './components/TechSection.vue'
 import MethodSection from './components/MethodSection.vue'
@@ -74,10 +75,11 @@ onBeforeUnmount(() => document.removeEventListener('click', onLink))
     <div data-pane="inicio"><ClientsStrip /></div>
     <div data-pane="empresa">
       <nav class="subnav" aria-label="Ir a una sección">
-        <a href="#about">Nosotros</a><a href="#services">Servicios</a><a href="#experience">Experiencia</a><a href="#tech">Tecnología</a><a href="#method">Método</a><a href="#faq">Preguntas</a>
+        <a href="#about">Nosotros</a><a href="#cv">CV</a><a href="#services">Servicios</a><a href="#experience">Experiencia</a><a href="#tech">Tecnología</a><a href="#method">Método</a><a href="#faq">Preguntas</a>
       </nav>
       <AboutSection />
     </div>
+    <div data-pane="empresa"><CvSection /></div>
     <div data-pane="empresa"><MissionVision /></div>
     <div data-pane="inicio"><WorkSection /></div>
     <div data-pane="empresa"><ServicesSection /></div>
