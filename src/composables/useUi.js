@@ -43,7 +43,7 @@ export const tab = ref('inicio')
 // Sección -> pestaña
 const PANES = {
   inicio: ['home', 'clients', 'work'],
-  empresa: ['about', 'mission', 'services', 'experience', 'tech', 'method', 'testimonials', 'faq'],
+  empresa: ['about', 'cv', 'mission', 'services', 'experience', 'tech', 'method', 'testimonials', 'faq'],
   cotiza: ['packages', 'book'],
   contacto: ['contact'],
 }
