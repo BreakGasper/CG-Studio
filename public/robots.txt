@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Sitemap: https://cg-studio-1d248.web.app/sitemap.xml
